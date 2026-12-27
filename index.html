@@ -3,11 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>ty. | Ai tuoi social ci pensiamo noi | 2YOU Agency</title>
-<meta name="description" content="ty. (2YOU Agency), studio di contenuti e crescita. Strategia, riprese, editing, pubblicazione e risultati per aziende che vogliono crescere. Sicilia." />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<title>ty. | Ai tuoi social ci pensiamo noi | TwoYou Agency</title>
+<meta name="description" content="ty. (TwoYou Agency), studio di contenuti e crescita. Strategia, riprese, editing, pubblicazione e risultati per aziende che vogliono crescere. Sicilia." />
 <style>
 :root{
   --paper:#FFFFFF; --paper-2:#F5F6F1; --paper-3:#EAECE3;
@@ -200,7 +197,9 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-h
 .case .cap{margin-top:16px}
 .case .cap h3{font-family:var(--display);font-weight:700;font-size:19px;letter-spacing:-.01em}
 .case .cap p{font-size:13.5px;color:var(--ink-soft);margin-top:4px}
-.case-note{margin-top:30px;font-size:13px;color:var(--ink-faint)}
+.case-note{margin-top:30px;font-size:13px;color:var(--ink-faint);max-width:72ch;line-height:1.6}
+.case-note a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;transition:color .2s}
+.case-note a:hover{color:var(--ink)}
 
 /* case video feel */
 .case{display:block;cursor:pointer}
@@ -403,8 +402,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-h
 
 .foot{background:var(--black);color:rgba(255,255,255,.5);padding:72px var(--pad) 36px;border-top:1px solid var(--line-d)}
 .foot .inner{max-width:var(--maxw);margin-inline:auto}
-.foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:clamp(28px,4vw,56px);padding-bottom:40px;border-bottom:1px solid var(--line-d)}
-@media(max-width:720px){.foot-top{grid-template-columns:1fr 1fr;gap:34px 24px}}
+.foot-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.15fr;gap:clamp(26px,3.2vw,48px);padding-bottom:40px;border-bottom:1px solid var(--line-d)}
+@media(max-width:980px){.foot-top{grid-template-columns:1fr 1fr;gap:34px 24px}}
 @media(max-width:460px){.foot-top{grid-template-columns:1fr}}
 .foot-brand .logo img{height:30px}
 .foot-brand .tag{margin-top:18px;font-size:14px;color:rgba(255,255,255,.55);max-width:34ch;line-height:1.55}
@@ -483,6 +482,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-h
 .rmodal .frame{position:relative;flex:1 1 auto;min-height:0;border-radius:20px;overflow:hidden;background:#14160f;box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 0 0 1px rgba(209,246,167,.3)}
 .rmodal iframe{display:block;width:100%;height:min(72vh,720px);border:0;background:#14160f}
 .rmodal .ld{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.5);pointer-events:none}
+.rmodal .rnote{margin:10px 2px 0;font-size:11.5px;line-height:1.5;color:rgba(255,255,255,.42)}
+.rmodal .rnote a{color:rgba(255,255,255,.62);text-decoration:underline;text-underline-offset:2px}
 .rmodal .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#fff}
 .rmodal .ttl{font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:-.01em;line-height:1.2}
 .rmodal .ttl small{display:block;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:4px}
@@ -598,18 +599,18 @@ body.rlock{overflow:hidden}
 .method h2{margin-top:16px;color:#fff}
 .method .top p{color:rgba(255,255,255,.62);margin-top:16px;font-size:clamp(16px,1.4vw,18.5px);max-width:56ch}
 .mth{position:relative;margin-top:clamp(40px,4.6vw,62px);padding-left:clamp(44px,5vw,72px)}
-.mth .rail{position:absolute;left:clamp(13px,1.5vw,21px);top:6px;bottom:52px;width:2px;border-radius:2px;background:rgba(255,255,255,.1);overflow:visible}
+.mth .rail{position:absolute;left:clamp(13px,1.5vw,21px);top:6px;bottom:62px;width:2px;border-radius:2px;background:rgba(255,255,255,.1);overflow:visible}
 .mth .rail .rfill{position:absolute;left:0;right:0;top:0;height:calc(var(--p,0) * 100%);border-radius:2px;background:linear-gradient(180deg,var(--lime-deep),var(--lime));box-shadow:0 0 14px rgba(209,246,167,.5)}
-.mth .rail .rhead{position:absolute;left:50%;top:calc(var(--p,0) * 100%);width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#0a0c08;border:1.5px solid rgba(209,246,167,.8);display:grid;place-items:center;box-shadow:0 0 18px 3px rgba(209,246,167,.4),0 0 48px 12px rgba(209,246,167,.16);opacity:0;transition:opacity .4s}
-.mth .rail .rhead img{width:19px;height:auto}
-.mth .rail .rhead s{position:absolute;left:7.5px;top:4px;width:4.5px;height:4.5px;border-radius:50%;background:#efffd9;animation:tydot 1.1s ease-in-out infinite}
-.mth.live .rail .rhead{opacity:1}
+.mth .rail .rend{position:absolute;left:50%;bottom:-19px;width:38px;height:38px;margin-left:-19px;border-radius:50%;background:#0a0c08;border:1.5px solid rgba(255,255,255,.14);display:grid;place-items:center;opacity:.45;transform:scale(.88);transition:opacity .6s cubic-bezier(.2,.7,.2,1),transform .6s cubic-bezier(.2,.7,.2,1),border-color .6s,box-shadow .6s}
+.mth .rail .rend img{width:20px;height:auto;opacity:.5;transition:opacity .6s}
+.mth.done .rail .rend{opacity:1;transform:scale(1);border-color:rgba(209,246,167,.75);box-shadow:0 0 0 7px rgba(209,246,167,.08),0 0 26px rgba(209,246,167,.3)}
+.mth.done .rail .rend img{opacity:1}
 .mstep{position:relative;padding:0 0 clamp(34px,4vw,54px);opacity:.34;transform:translateY(10px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .mstep:last-child{padding-bottom:0}
 .mstep.on{opacity:1;transform:none}
 .mstep .dot{position:absolute;left:calc(clamp(13px,1.5vw,21px) - clamp(44px,5vw,72px) - 8px);top:7px;width:18px;height:18px;border-radius:50%;background:var(--black);border:2px solid rgba(255,255,255,.18);display:grid;place-items:center;transition:border-color .5s,box-shadow .5s}
 .mstep .dot::after{content:"";width:7px;height:7px;border-radius:50%;background:transparent;transition:background .5s}
-.mstep.on .dot{border-color:var(--lime);box-shadow:0 0 0 6px rgba(199,247,157,.1)}
+.mstep.on .dot{border-color:var(--lime);box-shadow:0 0 0 7px rgba(199,247,157,.11),0 0 18px rgba(199,247,157,.35)}
 .mstep.on .dot::after{background:var(--lime)}
 .mstep .k{display:inline-block;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin-bottom:8px}
 .mstep h3{font-size:clamp(23px,2.6vw,33px);letter-spacing:-.028em;color:#fff;line-height:1.08}
@@ -667,7 +668,7 @@ body.rlock{overflow:hidden}
 .cal .wrap{position:relative;z-index:1}
 .cal h2{color:#fff;max-width:18ch;margin-top:16px}
 .cal .sublead{color:rgba(255,255,255,.64);margin-top:16px;max-width:50ch;font-size:clamp(16px,1.5vw,18.5px)}
-.cal-grid{margin-top:clamp(32px,3.6vw,52px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(30px,4.6vw,76px);align-items:center}
+.cal-grid{margin-top:clamp(32px,3.6vw,52px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(30px,4.6vw,76px);align-items:start}
 @media(max-width:980px){.cal-grid{grid-template-columns:1fr;gap:34px}.cal-phone{order:-1;justify-self:center}}
 .cal-ctl .lab{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin-bottom:16px}
 .lev{max-width:460px}
@@ -684,6 +685,13 @@ body.rlock{overflow:hidden}
 .lev .cur{margin-top:20px;font-family:var(--display);font-weight:700;font-size:clamp(20px,2.2vw,25px);letter-spacing:-.025em;color:#fff;line-height:1.2}
 .lev .cur em{color:var(--lime)}
 .lev .sub{margin-top:8px;font-size:14.5px;color:rgba(255,255,255,.6);line-height:1.5;max-width:40ch;min-height:44px}
+.cal-inc{margin-top:28px;max-width:470px}
+.cal-inc .t{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);margin-bottom:14px}
+.cal-inc ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
+.cal-inc li{position:relative;padding-left:25px;font-size:14.5px;color:rgba(255,255,255,.84);line-height:1.4}
+.cal-inc li::before{content:"";position:absolute;left:0;top:1px;width:16px;height:16px;border-radius:50%;background:rgba(209,246,167,.14);border:1px solid rgba(209,246,167,.42)}
+.cal-inc li::after{content:"";position:absolute;left:5px;top:5.5px;width:5px;height:2.5px;border-left:2px solid var(--lime);border-bottom:2px solid var(--lime);transform:rotate(-45deg)}
+@media(max-width:560px){.cal-inc ul{grid-template-columns:1fr}}
 .cal-res{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;max-width:470px}
 .cal-res span{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:rgba(255,255,255,.8);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:9px 15px}
 .cal-res span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--lime)}
@@ -707,8 +715,8 @@ body.rlock{overflow:hidden}
 .cp-days{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;padding:0 16px}
 .cp-d{position:relative;aspect-ratio:1;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:500;color:rgba(255,255,255,.4);background:rgba(255,255,255,.035);border:1px solid transparent;transition:.25s}
 .cp-d.off{opacity:.25}
-.cp-d.has{cursor:pointer;color:#fff;background:rgba(209,246,167,.14);border-color:rgba(209,246,167,.3)}
-.cp-d.has:hover{background:rgba(209,246,167,.3)}
+.cp-d.has{color:#fff;background:rgba(209,246,167,.14);border-color:rgba(209,246,167,.3)}
+
 .cp-d.has::after{content:"";position:absolute;bottom:4px;left:50%;transform:translateX(-50%);width:4px;height:4px;border-radius:50%;background:var(--lime)}
 .cp-d.shoot{background:var(--lime);border-color:var(--lime);color:var(--ink);font-weight:700}
 .cp-d.shoot::after{display:none}
@@ -721,7 +729,7 @@ body.rlock{overflow:hidden}
 /* pannello inferiore */
 .cp-pan{margin-top:auto;position:relative;background:linear-gradient(180deg,rgba(209,246,167,.14),rgba(10,12,8,.9) 42%);border-top:1px solid rgba(209,246,167,.28);border-radius:26px 26px 0 0;padding:16px 16px 20px;min-height:43%}
 .cp-goal .t{font-family:var(--mono);font-size:8.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);margin-bottom:12px}
-.cp-bar{margin-bottom:13px}
+.cp-bar{margin-bottom:11px}
 .cp-bar .r1{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:6px}
 .cp-bar b{font-family:var(--display);font-weight:700;font-size:13.5px;color:#fff;letter-spacing:-.01em}
 .cp-bar small{font-size:9.5px;color:rgba(255,255,255,.5)}
@@ -729,16 +737,16 @@ body.rlock{overflow:hidden}
 .cp-bar i s{display:block;height:100%;width:0;border-radius:5px;background:linear-gradient(90deg,var(--lime-deep),var(--lime));transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
 .cp-tot{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .cp-tot span{font-size:10.5px;color:rgba(255,255,255,.72);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:5px 10px}
-.cp-day{position:absolute;inset:0;background:#0b0e08;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:26px 26px 0 0;padding:16px;transform:translateY(100%);transition:transform .4s cubic-bezier(.2,.8,.25,1)}
-.cp-day.open{transform:none}
-.cp-day .bk{display:inline-flex;align-items:center;gap:7px;cursor:pointer;background:none;border:0;padding:0;font-family:var(--mono);font-size:8.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
-.cp-day .bk svg{width:11px;height:11px}
-.cp-day .fm{display:inline-block;margin-top:12px;font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--lime);padding:4px 8px;border-radius:5px}
-.cp-day h5{font-family:var(--display);font-weight:700;font-size:16px;color:#fff;letter-spacing:-.02em;margin:10px 0 8px;line-height:1.14}
-.cp-day p{font-size:11.5px;line-height:1.5;color:rgba(255,255,255,.66)}
-.cp-day .mini{margin-top:12px;font-size:10px;color:rgba(255,255,255,.45);border-top:1px solid rgba(255,255,255,.1);padding-top:10px}
 @media(max-width:980px){.cal-phone{justify-self:center}.cal-res{max-width:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r,.stat.r{opacity:1;transform:none}.lead-card.r.in{transform:none}.hero h1 .lime-u{background-size:100% .16em}.climax .s::after{transform:scaleX(1)}}
+</style>
+<style>
+@font-face{font-family:'Bricolage Grotesque';src:url('fonts/bricolage-wght.woff2') format('woff2');font-weight:200 800;font-display:swap;font-style:normal}
+@font-face{font-family:'Inter';src:url('fonts/inter-400.woff2') format('woff2');font-weight:400;font-display:swap;font-style:normal}
+@font-face{font-family:'Inter';src:url('fonts/inter-500.woff2') format('woff2');font-weight:500;font-display:swap;font-style:normal}
+@font-face{font-family:'Inter';src:url('fonts/inter-600.woff2') format('woff2');font-weight:600;font-display:swap;font-style:normal}
+@font-face{font-family:'Space Mono';src:url('fonts/mono-400.woff2') format('woff2');font-weight:400;font-display:swap;font-style:normal}
+@font-face{font-family:'Space Mono';src:url('fonts/mono-700.woff2') format('woff2');font-weight:700;font-display:swap;font-style:normal}
 </style>
 </head>
 <body>
@@ -746,7 +754,7 @@ body.rlock{overflow:hidden}
 <div class="progress" id="progress"></div>
 
 <header class="head" id="head">
-  <a href="#top" class="logo"><img class="l" src="assets/ty_light.png" alt="ty."><img class="d" src="assets/ty_dark.png" alt="ty."><span class="cap">2YOU Agency</span></a>
+  <a href="#top" class="logo"><img class="l" src="assets/ty_light.png" alt="ty."><img class="d" src="assets/ty_dark.png" alt="ty."><span class="cap">TwoYou Agency</span></a>
   <nav class="nav">
     <a href="#servizi">Servizi</a>
     <a href="#casi">Casi studio</a>
@@ -767,14 +775,14 @@ body.rlock{overflow:hidden}
 <section class="hero">
   <div class="wrap">
     <h1 class="h-xl r d1">Ai tuoi social ci pensiamo noi.<br>Tu ti godi i <span class="hl">risultati</span>.</h1>
-    <p class="lead r d2">Oggi è sui social che le persone scelgono di chi fidarsi e dove andare. <b>Creiamo i contenuti che ti fanno notare</b>, ti rendono il riferimento del tuo settore e portano nuove persone nella tua attività, ogni giorno.</p>
+    <p class="lead r d2">Oggi è sui social che le persone scelgono di chi fidarsi e dove andare. <b>Creiamo i contenuti che fanno notare la tua attività</b>, ti rendono il punto di riferimento nel tuo settore e portano nuove persone da te, ogni giorno.</p>
     <div class="hero-cta r d3">
       <button class="btn btn-lime btn-lg" data-cta>Richiedi una consulenza gratuita <span class="ar">→</span></button>
       <a href="#casi" class="btn btn-ghost c btn-lg">Guarda i risultati reali</a>
     </div>
     <p class="hero-offer r d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Prima consulenza gratuita · Nessun impegno · Pochi posti ogni mese</p>
     <div class="hero-trust r d4">
-      <span class="av"><img src="assets/c_duo.jpg" alt=""><img src="assets/c_bognanno.jpg" alt=""><img src="assets/c_tacos.jpg" alt=""><img src="assets/c_orlando.jpg" alt=""></span>
+      <span class="av"><img src="assets/cl_duo.jpg" alt=""><img src="assets/cl_bognanno.jpg" alt=""><img src="assets/cl_tacos.jpg" alt=""><img src="assets/cl_occhipinti.jpg" alt=""></span>
       <span><span class="st">★★★★★</span> &nbsp;<b>Decine di aziende</b> già cresciute con noi</span>
     </div>
     <div class="hero-stats r d4">
@@ -789,7 +797,7 @@ body.rlock{overflow:hidden}
   <div class="wrap">
     <div class="hero-bottom">
       <a href="https://www.instagram.com/2youagency/" target="_blank" rel="noopener">Altri contenuti su Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-      <span>2YOU Agency · Sicilia</span>
+      <span>TwoYou Agency · Sicilia</span>
     </div>
   </div>
 </section>
@@ -799,18 +807,42 @@ body.rlock{overflow:hidden}
   <p class="lab">Hanno scelto ty.</p>
   <div class="cwrap">
     <div class="ctrack" id="ctrack">
-      <div class="cli"><img src="assets/c_bognanno.jpg" alt=""><span class="nm">Trattoria Bognanno</span></div>
-      <div class="cli"><img src="assets/c_tacos.jpg" alt=""><span class="nm">Tacos Land</span></div>
-      <div class="cli"><img src="assets/c_occhipinti.jpg" alt=""><span class="nm">Occhipinti</span></div>
-      <div class="cli"><img src="assets/c_lamattina.jpg" alt=""><span class="nm">Mobili La Mattina</span></div>
-      <div class="cli"><img src="assets/c_orlando.jpg" alt=""><span class="nm">Orlando Store</span></div>
-      <div class="cli"><img src="assets/c_duo.jpg" alt=""><span class="nm">Duo Estetica</span></div>
-      <div class="cli"><img src="assets/c_bognanno.jpg" alt=""><span class="nm">Trattoria Bognanno</span></div>
-      <div class="cli"><img src="assets/c_tacos.jpg" alt=""><span class="nm">Tacos Land</span></div>
-      <div class="cli"><img src="assets/c_occhipinti.jpg" alt=""><span class="nm">Occhipinti</span></div>
-      <div class="cli"><img src="assets/c_lamattina.jpg" alt=""><span class="nm">Mobili La Mattina</span></div>
-      <div class="cli"><img src="assets/c_orlando.jpg" alt=""><span class="nm">Orlando Store</span></div>
-      <div class="cli"><img src="assets/c_duo.jpg" alt=""><span class="nm">Duo Estetica</span></div>
+      <div class="cli"><img src="assets/cl_bognanno.jpg" alt="Trattoria Bognanno" loading="lazy"><span class="nm">Trattoria Bognanno</span></div>
+      <div class="cli"><img src="assets/cl_occhipinti.jpg" alt="Occhipinti Cilindri" loading="lazy"><span class="nm">Occhipinti Cilindri</span></div>
+      <div class="cli"><img src="assets/cl_duo.jpg" alt="Duo Estetica" loading="lazy"><span class="nm">Duo Estetica</span></div>
+      <div class="cli"><img src="assets/cl_lamattina.jpg" alt="Mobili La Mattina" loading="lazy"><span class="nm">Mobili La Mattina</span></div>
+      <div class="cli"><img src="assets/cl_ennasushi.jpg" alt="Enna Sushi &amp; Drink" loading="lazy"><span class="nm">Enna Sushi &amp; Drink</span></div>
+      <div class="cli"><img src="assets/cl_caruso.jpg" alt="Caruso Macchine Agricole" loading="lazy"><span class="nm">Caruso Macchine Agricole</span></div>
+      <div class="cli"><img src="assets/cl_mode.jpg" alt="Modè Store" loading="lazy"><span class="nm">Modè Store</span></div>
+      <div class="cli"><img src="assets/cl_luxury.jpg" alt="Luxury Hair Spa" loading="lazy"><span class="nm">Luxury Hair Spa</span></div>
+      <div class="cli"><img src="assets/cl_tacos.jpg" alt="Tacos Land" loading="lazy"><span class="nm">Tacos Land</span></div>
+      <div class="cli"><img src="assets/cl_euroinfissi.jpg" alt="EuroInfissi" loading="lazy"><span class="nm">EuroInfissi</span></div>
+      <div class="cli"><img src="assets/cl_greysbeth.jpg" alt="GreysBeth" loading="lazy"><span class="nm">GreysBeth</span></div>
+      <div class="cli"><img src="assets/cl_sweetanimal.jpg" alt="Sweet Animal" loading="lazy"><span class="nm">Sweet Animal</span></div>
+      <div class="cli"><img src="assets/cl_spedire.jpg" alt="SpedireAdesso" loading="lazy"><span class="nm">SpedireAdesso</span></div>
+      <div class="cli"><img src="assets/cl_dinamico.jpg" alt="Dinamico Osteopatia" loading="lazy"><span class="nm">Dinamico Osteopatia</span></div>
+      <div class="cli"><img src="assets/cl_agora.jpg" alt="Caffè Agorà" loading="lazy"><span class="nm">Caffè Agorà</span></div>
+      <div class="cli"><img src="assets/cl_orlando.jpg" alt="Orlando Store" loading="lazy"><span class="nm">Orlando Store</span></div>
+      <div class="cli"><img src="assets/cl_sanna.jpg" alt="S. Anna Enna Calcio" loading="lazy"><span class="nm">S. Anna Enna Calcio</span></div>
+      <div class="cli"><img src="assets/cl_tommy.jpg" alt="Tommy's Wine" loading="lazy"><span class="nm">Tommy's Wine</span></div>
+      <div class="cli"><img src="assets/cl_bognanno.jpg" alt="Trattoria Bognanno" loading="lazy"><span class="nm">Trattoria Bognanno</span></div>
+      <div class="cli"><img src="assets/cl_occhipinti.jpg" alt="Occhipinti Cilindri" loading="lazy"><span class="nm">Occhipinti Cilindri</span></div>
+      <div class="cli"><img src="assets/cl_duo.jpg" alt="Duo Estetica" loading="lazy"><span class="nm">Duo Estetica</span></div>
+      <div class="cli"><img src="assets/cl_lamattina.jpg" alt="Mobili La Mattina" loading="lazy"><span class="nm">Mobili La Mattina</span></div>
+      <div class="cli"><img src="assets/cl_ennasushi.jpg" alt="Enna Sushi &amp; Drink" loading="lazy"><span class="nm">Enna Sushi &amp; Drink</span></div>
+      <div class="cli"><img src="assets/cl_caruso.jpg" alt="Caruso Macchine Agricole" loading="lazy"><span class="nm">Caruso Macchine Agricole</span></div>
+      <div class="cli"><img src="assets/cl_mode.jpg" alt="Modè Store" loading="lazy"><span class="nm">Modè Store</span></div>
+      <div class="cli"><img src="assets/cl_luxury.jpg" alt="Luxury Hair Spa" loading="lazy"><span class="nm">Luxury Hair Spa</span></div>
+      <div class="cli"><img src="assets/cl_tacos.jpg" alt="Tacos Land" loading="lazy"><span class="nm">Tacos Land</span></div>
+      <div class="cli"><img src="assets/cl_euroinfissi.jpg" alt="EuroInfissi" loading="lazy"><span class="nm">EuroInfissi</span></div>
+      <div class="cli"><img src="assets/cl_greysbeth.jpg" alt="GreysBeth" loading="lazy"><span class="nm">GreysBeth</span></div>
+      <div class="cli"><img src="assets/cl_sweetanimal.jpg" alt="Sweet Animal" loading="lazy"><span class="nm">Sweet Animal</span></div>
+      <div class="cli"><img src="assets/cl_spedire.jpg" alt="SpedireAdesso" loading="lazy"><span class="nm">SpedireAdesso</span></div>
+      <div class="cli"><img src="assets/cl_dinamico.jpg" alt="Dinamico Osteopatia" loading="lazy"><span class="nm">Dinamico Osteopatia</span></div>
+      <div class="cli"><img src="assets/cl_agora.jpg" alt="Caffè Agorà" loading="lazy"><span class="nm">Caffè Agorà</span></div>
+      <div class="cli"><img src="assets/cl_orlando.jpg" alt="Orlando Store" loading="lazy"><span class="nm">Orlando Store</span></div>
+      <div class="cli"><img src="assets/cl_sanna.jpg" alt="S. Anna Enna Calcio" loading="lazy"><span class="nm">S. Anna Enna Calcio</span></div>
+      <div class="cli"><img src="assets/cl_tommy.jpg" alt="Tommy's Wine" loading="lazy"><span class="nm">Tommy's Wine</span></div>
     </div>
   </div>
 </section>
@@ -888,17 +920,29 @@ body.rlock{overflow:hidden}
         <div class="media"><span class="tag">Backstage</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/instagram-agency-reel-september.jpg" alt="" loading="lazy"><div class="res"><div class="big">Dietro le quinte</div><div class="sm">Un giorno intero sul set con noi</div></div></div>
         <div class="cap"><h3>Una giornata con ty.</h3><p>Come lavoriamo, davvero.</p></div>
       </a>
+      <a class="case r d1" href="https://www.instagram.com/2youagency/reel/DhNYfzVtBBj/" target="_blank" rel="noopener">
+        <div class="media"><span class="tag">Agenzia</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/cs_enna2you.jpg" alt="" loading="lazy"></div>
+        <div class="cap"><h3>Il cambiamento con ty.</h3><p>TwoYou Agency &middot; il metodo dietro i video, non solo i video.</p></div>
+      </a>
+      <a class="case r" href="https://www.instagram.com/2youagency/reposts/" target="_blank" rel="noopener">
+        <div class="media"><span class="tag">Ristorazione</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/cs_bognanno_sogno.jpg" alt="" loading="lazy"></div>
+        <div class="cap"><h3>Trattoria Bognanno</h3><p>Trattoria di paese &middot; diventata un&#39;icona del web, conosciuta in tutta Italia.</p></div>
+      </a>
       <a class="case r d1" href="https://www.instagram.com/elisabetta_greysbeth/reel/DeKPRAUigfY/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Allevamento</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/greysbeth.jpg" alt="" loading="lazy"><div class="res"><div class="big">Inondata di richieste</div><div class="sm">Potenziali clienti in target, su misura</div></div></div>
-        <div class="cap"><h3>Greysbeth</h3><p>Allevamento di Weimaraner reso un riferimento.</p></div>
+        <div class="cap"><h3>Greysbeth</h3><p>Allevamento di Weimaraner &middot; visibilit&agrave; esplosa e centinaia di contatti.</p></div>
+      </a>
+      <a class="case r" href="https://www.instagram.com/2youagency/reposts/" target="_blank" rel="noopener">
+        <div class="media"><span class="tag">Agricoltura</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/cs_caruso_trincia.jpg" alt="" loading="lazy"></div>
+        <div class="cap"><h3>Caruso Macchine Agricole</h3><p>Macchine agricole &middot; 18 preventivi da un solo video, nuovi clienti e visibilit&agrave; esplosa.</p></div>
       </a>
       <a class="case r d2" href="https://www.instagram.com/asd_s.annaenna/reel/DeO_zYdIino/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Sport</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/cs_calcio.jpg" alt="" loading="lazy"><div class="res"><div class="big">Community attiva</div><div class="sm">Tifosi e famiglie coinvolti ogni settimana</div></div></div>
-        <div class="cap"><h3>ASD Sant&#39;Anna</h3><p>Dal campo ai social, con una vera identita.</p></div>
+        <div class="cap"><h3>ASD Sant&#39;Anna</h3><p>Societ&agrave; calcistica &middot; visibilit&agrave; cresciuta in modo netto.</p></div>
       </a>
       <a class="case r" href="https://www.instagram.com/ennasushiedrink/reel/DfsICDwAGzo/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Ristorazione</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfsICDwAGzo.jpg" alt="" loading="lazy"><div class="res"><div class="big">Pausa pranzo</div><div class="sm">Un format fisso per la fascia di mezzogiorno</div></div></div>
-        <div class="cap"><h3>Enna Sushi & Drink</h3><p>La pausa pranzo raccontata come un appuntamento.</p></div>
+        <div class="cap"><h3>Enna Sushi & Drink</h3><p>Ristorante sushi &middot; pi&ugrave; visibilit&agrave; e nuovi clienti.</p></div>
       </a>
       <a class="case r d1" href="https://www.instagram.com/occhipinticilindri/reel/Dfsl4i2siPd/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Industria</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_Dfsl4i2siPd.jpg" alt="" loading="lazy"><div class="res"><div class="big">In fiera a EIMA</div><div class="sm">Il brand davanti a un pubblico nazionale</div></div></div>
@@ -910,19 +954,19 @@ body.rlock{overflow:hidden}
       </a>
       <a class="case r" href="https://www.instagram.com/duoesteticaenna/reel/DfsKXSzq4nt/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Beauty</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfsKXSzq4nt.jpg" alt="" loading="lazy"><div class="res"><div class="big">Servizio in vetrina</div><div class="sm">Un trattamento spiegato e desiderato</div></div></div>
-        <div class="cap"><h3>Duo Estetica</h3><p>Il trattamento Rigenera raccontato passo passo.</p></div>
+        <div class="cap"><h3>Duo Estetica</h3><p>Centro estetico &middot; pi&ugrave; visibilit&agrave; e nuove clienti.</p></div>
       </a>
       <a class="case r d1" href="https://www.instagram.com/store_orlandoricambi/reel/DfsHriNxYDB/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Retail</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfsHriNxYDB.jpg" alt="" loading="lazy"><div class="res"><div class="big">Promo lanciata</div><div class="sm">L&#39;offerta portata davanti ai clienti giusti</div></div></div>
-        <div class="cap"><h3>Orlando Store</h3><p>Quando l&#39;annuncio arriva a tutta la zona.</p></div>
+        <div class="cap"><h3>Orlando Store</h3><p>Ricambi agricoli &middot; pi&ugrave; visibilit&agrave; e nuovi clienti.</p></div>
       </a>
       <a class="case r d2" href="https://www.instagram.com/sweet.animalreal/reel/DfsHj5FmRIE/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">E-commerce</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfsHj5FmRIE.jpg" alt="" loading="lazy"><div class="res"><div class="big">Prodotto spiegato</div><div class="sm">Dal dettaglio tecnico al desiderio</div></div></div>
         <div class="cap"><h3>Sweet Animal</h3><p>Il capo invernale raccontato in trenta secondi.</p></div>
       </a>
       <a class="case r" href="https://www.instagram.com/tommyswine/reel/DfkarSjsmej/" target="_blank" rel="noopener">
-        <div class="media"><span class="tag">Ristorazione</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfkarSjsmej.jpg" alt="" loading="lazy"><div class="res"><div class="big">Storia del locale</div><div class="sm">Il legame con Enna Alta al centro</div></div></div>
-        <div class="cap"><h3>Tommy&#39;s Wine</h3><p>Un racconto che fa affezionare al posto.</p></div>
+        <div class="media"><span class="tag">Ristorazione</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfkarSjsmej.jpg" alt="" loading="lazy"></div>
+        <div class="cap"><h3>Tommy&#39;s Wine</h3><p>Enoteca e osteria &middot; visibilit&agrave; cresciuta in citt&agrave;.</p></div>
       </a>
       <a class="case r d1" href="https://www.instagram.com/spedireadesso/reel/DfkZ59cxV4N/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Logistica</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfkZ59cxV4N.jpg" alt="" loading="lazy"><div class="res"><div class="big">Semplicita mostrata</div><div class="sm">Spedire in tre click, fatto vedere davvero</div></div></div>
@@ -930,7 +974,7 @@ body.rlock{overflow:hidden}
       </a>
       <a class="case r d2" href="https://www.instagram.com/mobili.lamattina/reel/DfkZhKZxn6Y/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Arredamento</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfkZhKZxn6Y.jpg" alt="" loading="lazy"><div class="res"><div class="big">Guida all&#39;acquisto</div><div class="sm">Due finiture a confronto, dubbio risolto</div></div></div>
-        <div class="cap"><h3>Mobili La Mattina</h3><p>Il consiglio dell&#39;esperto che costruisce fiducia.</p></div>
+        <div class="cap"><h3>Mobili La Mattina</h3><p>Showroom d&#39;arredamento &middot; nuovi clienti in showroom e online.</p></div>
       </a>
       <a class="case r" href="https://www.instagram.com/luxury_hair_spa/reel/DfSXmpTNKPG/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Beauty</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfSXmpTNKPG.jpg" alt="" loading="lazy"><div class="res"><div class="big">Il team in vetrina</div><div class="sm">Le persone dietro il salone</div></div></div>
@@ -938,7 +982,7 @@ body.rlock{overflow:hidden}
       </a>
       <a class="case r d1" href="https://www.instagram.com/elisabetta_greysbeth/reel/DfkY-hTxJgp/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Allevamento</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfkY-hTxJgp.jpg" alt="" loading="lazy"><div class="res"><div class="big">Contenuto che informa</div><div class="sm">Curiosita sulla razza, pubblico in target</div></div></div>
-        <div class="cap"><h3>GreysBeth</h3><p>Il format che attira chi cerca davvero un Weimaraner.</p></div>
+        <div class="cap"><h3>GreysBeth</h3><p>Allevamento di Weimaraner &middot; richieste dalle persone giuste.</p></div>
       </a>
       <a class="case r d2" href="https://www.instagram.com/sweet.animalreal/reel/DfkZMqJDGib/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">E-commerce</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfkZMqJDGib.jpg" alt="" loading="lazy"><div class="res"><div class="big">Il perche del brand</div><div class="sm">La storia prima del prodotto</div></div></div>
@@ -946,11 +990,11 @@ body.rlock{overflow:hidden}
       </a>
       <a class="case r" href="https://www.instagram.com/store_orlandoricambi/reel/DfaFrCOufnw/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Retail</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfaFrCOufnw.jpg" alt="" loading="lazy"><div class="res"><div class="big">Stagionalita</div><div class="sm">Il prodotto giusto nel momento giusto</div></div></div>
-        <div class="cap"><h3>Orlando Store</h3><p>Reti per le olive, nel pieno della raccolta.</p></div>
+        <div class="cap"><h3>Orlando Store</h3><p>Ricambi agricoli &middot; il prodotto giusto al momento giusto.</p></div>
       </a>
       <a class="case r d1" href="https://www.instagram.com/duoesteticaenna/reel/DfaF-tnDRI_/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Beauty</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfaF-tnDRI_.jpg" alt="" loading="lazy"><div class="res"><div class="big">Novita annunciata</div><div class="sm">Una comodita in piu per le clienti</div></div></div>
-        <div class="cap"><h3>Duo Estetica</h3><p>Un servizio nuovo comunicato in modo semplice.</p></div>
+        <div class="cap"><h3>Duo Estetica</h3><p>Centro estetico &middot; servizi nuovi che arrivano a tutte.</p></div>
       </a>
       <a class="case r d2" href="https://www.instagram.com/spedireadesso/reel/DfaF2_cMvCi/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Logistica</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfaF2_cMvCi.jpg" alt="" loading="lazy"><div class="res"><div class="big">Servizio poco noto</div><div class="sm">Lettere e raccomandate, spiegate</div></div></div>
@@ -966,11 +1010,11 @@ body.rlock{overflow:hidden}
       </a>
       <a class="case r d2" href="https://www.instagram.com/ennasushiedrink/reel/DfSZejjAn0e/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Ristorazione</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfSZejjAn0e.jpg" alt="" loading="lazy"><div class="res"><div class="big">Format educativo</div><div class="sm">Tre regole, tono leggero</div></div></div>
-        <div class="cap"><h3>Enna Sushi & Drink</h3><p>Come si ordina il sushi, senza prediche.</p></div>
+        <div class="cap"><h3>Enna Sushi & Drink</h3><p>Ristorante sushi &middot; pi&ugrave; persone che scelgono il locale.</p></div>
       </a>
       <a class="case r" href="https://www.instagram.com/elisabetta_greysbeth/reel/DfSYRZ4RO9V/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Allevamento</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/r_DfSYRZ4RO9V.jpg" alt="" loading="lazy"><div class="res"><div class="big">Annuncio cucciolata</div><div class="sm">Richieste da chi aspettava</div></div></div>
-        <div class="cap"><h3>GreysBeth</h3><p>L&#39;annuncio che fa muovere il pubblico giusto.</p></div>
+        <div class="cap"><h3>GreysBeth</h3><p>Allevamento di Weimaraner &middot; un pubblico che risponde davvero.</p></div>
       </a>
       <a class="case r d1" href="https://www.instagram.com/mode.storenna/reel/DeJ2yLyMXwk/" target="_blank" rel="noopener">
         <div class="media"><span class="tag">Moda</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/mode-esterno.jpg" alt="" loading="lazy"><div class="res"><div class="big">Negozio riconoscibile</div><div class="sm">Lo stile del punto vendita, online</div></div></div>
@@ -980,8 +1024,9 @@ body.rlock{overflow:hidden}
         <div class="media"><span class="tag">Ristorazione</span><span class="ig"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8z"/></svg> @2youagency</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><img src="assets/trattoria-bognanno.jpg" alt="" loading="lazy"><div class="res"><div class="big">Tavoli prenotati</div><div class="sm">Il piatto giusto mostrato al momento giusto</div></div></div>
         <div class="cap"><h3>Trattoria Bognanno</h3><p>La cucina di casa diventata desiderio.</p></div>
       </a>
+      
     </div>
-    <p class="case-note r">Tocca un contenuto per guardarlo su Instagram · @2youagency. Alcuni numeri sono da confermare con i dati aggiornati.</p>
+    <p class="case-note r">Tocca un contenuto per guardarlo su Instagram. Qui ne vedi solo una parte: <a href="https://www.instagram.com/2youagency/reposts/" target="_blank" rel="noopener">tutti i video e tutti i clienti che seguiamo sono nei repost del nostro profilo</a>, uno per uno, senza selezioni.</p>
     <div class="cases-cta r"><button class="btn btn-dark btn-lg" data-cta>Voglio risultati così anch'io <span class="ar">→</span></button></div>
   </div>
 </section>
@@ -1061,7 +1106,7 @@ body.rlock{overflow:hidden}
   <div class="wrap">
     <div class="top"><span class="eyebrow c r">Come lavoriamo</span><h2 class="h-lg r d1">Cinque fasi. Tu non ne gestisci <em class="lime-u">nessuna</em>.</h2><p class="r d2">Dall'analisi alla crescita facciamo tutto noi, con un metodo che ripetiamo ogni mese. Tu sai sempre a che punto siamo, senza dover mettere mano a niente.</p></div>
     <div class="mth" id="mth">
-      <span class="rail" aria-hidden="true"><i class="rfill"></i><b class="rhead"><img src="assets/ty_light.png" alt=""><s></s></b></span>
+      <span class="rail" aria-hidden="true"><i class="rfill"></i><b class="rend"><img src="assets/ty_light.png" alt=""></b></span>
       <article class="mstep">
         <span class="dot" aria-hidden="true"></span>
         <span class="k">Fase 01</span>
@@ -1112,20 +1157,30 @@ body.rlock{overflow:hidden}
   <div class="wrap">
     <span class="eyebrow c r">Cosa ottieni lavorando con noi</span>
     <h2 class="h-lg r d1">Un mese intero di contenuti, <em class="lime-u">già pianificato</em>.</h2>
-    <p class="sublead r d2">Sposta la leva e guarda come cambia il tuo mese. Tocca un giorno per vedere cosa esce e perché.</p>
+    <p class="sublead r d2">Sposta la leva e guarda come cambia la tua presenza. Al resto pensiamo noi, dalla prima idea alla pubblicazione.</p>
     <div class="cal-grid">
       <div class="cal-ctl r d2">
         <p class="lab">Quanto vuoi essere presente</p>
         <div class="lev">
-          <input type="range" id="calLev" min="1" max="3" step="1" value="2" aria-label="Ritmo di pubblicazione">
+          <input type="range" id="calLev" min="1" max="3" step="1" value="2" aria-label="Quanto vuoi essere presente">
           <div class="marks"><span data-m="1">Leggero</span><span data-m="2" class="on">Costante</span><span data-m="3">Intenso</span></div>
-          <p class="cur" id="levCur">—</p>
-          <p class="sub" id="levSub">—</p>
+          <p class="cur" id="levCur">&#8212;</p>
+          <p class="sub" id="levSub">&#8212;</p>
         </div>
-        <div class="cal-res" id="calRes"></div>
+        <div class="cal-inc">
+          <p class="t">Cosa puoi ottenere</p>
+          <ul>
+            <li>Strategia e piano del mese</li>
+            <li>Riprese professionali in sede</li>
+            <li>Montaggio, testi e grafiche</li>
+            <li>Pubblicazione sui tuoi profili</li>
+            <li>Report a fine mese</li>
+            <li>Su richiesta: ADV, sito e grafica</li>
+          </ul>
+        </div>
         <div class="cal-act">
           <button class="btn btn-lime btn-lg" data-cta>Voglio il mio mese <span class="ar">&#8594;</span></button>
-          <span>Il piano vero nasce dopo l&#39;analisi della tua attività.</span>
+          <span>Il piano vero nasce dopo l&#39;analisi della tua attivit&agrave;.</span>
         </div>
       </div>
       <div class="cal-phone r d1">
@@ -1134,24 +1189,18 @@ body.rlock{overflow:hidden}
           <div class="cp-screen">
             <span class="cp-island" aria-hidden="true"></span>
             <div class="cp-top">
-              <div class="hd"><b>Il tuo mese con ty.</b><span id="cpPace">12 contenuti</span></div>
+              <div class="hd"><b>Il tuo mese con ty.</b><span id="cpPace">Costante</span></div>
               <div class="cp-dow"><span>L</span><span>M</span><span>M</span><span>G</span><span>V</span><span>S</span><span>D</span></div>
             </div>
             <div class="cp-days" id="cpDays"></div>
             <div class="cp-leg"><span><i class="l1"></i>Contenuto</span><span><i class="l2"></i>Riprese</span><span><i class="l3"></i>Report</span></div>
             <div class="cp-pan">
               <div class="cp-goal">
-                <div class="t">Obiettivo del piano</div>
-                <div class="cp-bar"><div class="r1"><b>Più visibilità</b><small>più persone ti vedono</small></div><i><s id="cpB1"></s></i></div>
-                <div class="cp-bar"><div class="r1"><b>Più potenziali clienti</b><small>più occasioni di essere scelto</small></div><i><s id="cpB2"></s></i></div>
+                <div class="t">Dove ti porta questo mese</div>
+                <div class="cp-bar"><div class="r1"><b>Pi&ugrave; visibilit&agrave;</b><small>ti vedono</small></div><i><s id="cpB1"></s></i></div>
+                <div class="cp-bar"><div class="r1"><b>Pi&ugrave; potenziali clienti</b><small>ti scrivono</small></div><i><s id="cpB2"></s></i></div>
+                <div class="cp-bar"><div class="r1"><b>Pi&ugrave; autorevolezza</b><small>ti scelgono</small></div><i><s id="cpB3"></s></i></div>
                 <div class="cp-tot" id="cpTot"></div>
-              </div>
-              <div class="cp-day" id="cpDay">
-                <button class="bk" type="button" id="cpBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg> Torna al mese</button>
-                <span class="fm" id="cpFm">Format</span>
-                <h5 id="cpTt">—</h5>
-                <p id="cpWhy">—</p>
-                <p class="mini" id="cpMini">—</p>
               </div>
             </div>
           </div>
@@ -1166,7 +1215,7 @@ body.rlock{overflow:hidden}
   <div class="wrap">
     <span class="eyebrow r">Lo studio</span>
     <h2 class="h-lg r d1" style="margin-top:18px">Le persone dietro <em>ty.</em></h2>
-    <p class="lead sub r d2">Un team che unisce strategia, scrittura e produzione. Ogni contenuto nasce da mani che sanno cosa stanno facendo.</p>
+    <p class="lead sub r d2">Un team che unisce marketing, strategia, scrittura, riprese e montaggio. Ogni contenuto nasce da mani che sanno cosa stanno facendo, e ogni scelta serve a portarti all'obiettivo.</p>
     <div class="team-grid">
       <div class="member r"><div class="ph has-img"><img class="pho" src="assets/team_giuseppe.jpg" alt="Giuseppe Di Stefano" loading="lazy"><span class="dot"></span><span class="ovl"><b>Giuseppe Di Stefano</b><i>Founder</i></span></div></div>
       <div class="member r d1"><div class="ph has-img"><img class="pho" src="assets/team_simone.jpg" alt="Simone Licari" loading="lazy"><span class="dot"></span><span class="ovl"><b>Simone Licari</b><i>Founder</i></span></div></div>
@@ -1196,10 +1245,10 @@ body.rlock{overflow:hidden}
     <span class="eyebrow r">Le parole dei clienti</span>
     <h2 class="h-lg r d1" style="margin-top:18px">Lo dicono loro, non noi.</h2>
     <div class="testi-mask r d2"><div class="testi-track" id="testiTrack">
-      <div class="tq"><div class="stars">★★★★★</div><q>Simone e Giuseppe sono due ragazzi fantastici. Lavoro con loro da mesi: pieni di iniziativa e idee, ti mettono subito a tuo agio. Promossi a pieni voti.</q><div class="who"><img src="assets/c_duo.jpg" alt=""><div><b>Loredana</b><span>Duo Estetica</span></div></div></div>
-      <div class="tq"><div class="stars">★★★★★</div><q>Un bel lavoro state facendo, ragazzi. Grazie per quello che fate per noi: siamo molto contenti. Ci siamo affidati a voi e crediamo in voi.</q><div class="who"><img src="assets/c_bognanno.jpg" alt=""><div><b>Sonia</b><span>Trattoria Bognanno</span></div></div></div>
-      <div class="tq"><div class="stars">★★★★★</div><q>Sono pure io scioccato di come sta andando l'ultimo video!</q><div class="who"><img src="assets/c_tacos.jpg" alt=""><div><b>Tacos Land</b><span>Street food · Enna</span></div></div></div>
-      <div class="tq"><div class="stars">★★★★★</div><q>Ragazzi eccezionali, dei veri professionisti. Riescono a farti passare la timidezza davanti alla telecamera: con loro le riprese diventano un gioco. I numeri uno.</q><div class="who"><img src="assets/c_orlando.jpg" alt=""><div><b>Giovanna</b><span>Orlando Store</span></div></div></div>
+      <div class="tq"><div class="stars">★★★★★</div><q>Simone e Giuseppe sono due ragazzi fantastici. Lavoro con loro da mesi: pieni di iniziativa e idee, ti mettono subito a tuo agio. Promossi a pieni voti.</q><div class="who"><img src="assets/cl_duo.jpg" alt=""><div><b>Loredana</b><span>Duo Estetica</span></div></div></div>
+      <div class="tq"><div class="stars">★★★★★</div><q>Un bel lavoro state facendo, ragazzi. Grazie per quello che fate per noi: siamo molto contenti. Ci siamo affidati a voi e crediamo in voi.</q><div class="who"><img src="assets/cl_bognanno.jpg" alt=""><div><b>Sonia</b><span>Trattoria Bognanno</span></div></div></div>
+      <div class="tq"><div class="stars">★★★★★</div><q>Sono pure io scioccato di come sta andando l'ultimo video!</q><div class="who"><img src="assets/cl_tacos.jpg" alt=""><div><b>Tacos Land</b><span>Street food · Enna</span></div></div></div>
+      <div class="tq"><div class="stars">★★★★★</div><q>Ragazzi eccezionali, dei veri professionisti. Riescono a farti passare la timidezza davanti alla telecamera: con loro le riprese diventano un gioco. I numeri uno.</q><div class="who"><img src="assets/cl_orlando.jpg" alt=""><div><b>Giovanna</b><span>Orlando Store</span></div></div></div>
     </div></div>
     <div class="testi-cta r"><p>La prossima recensione come queste può essere la tua.</p><button class="btn btn-dark btn-lg" data-cta>Voglio risultati come loro <span class="ar">→</span></button></div>
   </div>
@@ -1296,9 +1345,16 @@ body.rlock{overflow:hidden}
         <a href="https://www.instagram.com/2youagency/" target="_blank" rel="noopener">Instagram</a>
         <a href="#contatti">Contatti</a>
       </div>
+      <div class="foot-col">
+        <h4>Contatti</h4>
+        <a href="tel:+393457657882">+39 345 765 7882</a>
+        <a href="tel:+393345297057">+39 334 529 7057</a>
+        <a href="mailto:two2youagency@gmail.com">two2youagency@gmail.com</a>
+        <a href="https://wa.me/393457657882" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+      </div>
     </div>
     <div class="foot-bot">
-      <p>© <span id="yr"></span> 2YOU Agency di Di Stefano &amp; Licari · Sicilia, Italia · <a href="privacy.html">Privacy Policy</a></p>
+      <p>© <span id="yr"></span> TwoYou Agency · Sicilia, Italia · <a href="privacy.html">Privacy Policy</a></p>
       <p>Content &amp; Growth Studio</p>
     </div>
   </div>
@@ -1311,7 +1367,8 @@ body.rlock{overflow:hidden}
     <button class="x" type="button" id="rclose" aria-label="Chiudi">&#10005;</button>
     <div class="frame"><span class="ld">Caricamento…</span><iframe id="rframe" allow="autoplay; encrypted-media; picture-in-picture" allowtransparency="true" scrolling="no" title="Reel"></iframe></div>
     <div class="bar"><div class="ttl" id="rttl"></div><a class="ig" id="rig" href="#" target="_blank" rel="noopener">Apri su Instagram ↗</a></div>
-  </div>
+    <p class="rnote">Il video è caricato da Instagram, che può usare cookie propri. <a href="privacy.html">Dettagli</a>.</p>
+      </div>
 </div>
 <script>
 const CONFIG={whatsappNumber:"393457657882",gform:{action:"https://docs.google.com/forms/d/e/1FAIpQLScXHRLjodeSBuxvOUDrwNuc5VjvfPOsT2HsE3begLcxKWDEEA/formResponse",nome:"entry.1032406077",attivita:"entry.972924807",email:"entry.846295882",whatsapp:"entry.916945764"}};
@@ -1319,7 +1376,7 @@ const $$=s=>document.querySelectorAll(s);
 
 // reel 3D carousel (arco, continuo)
 (function(){
-  const reels=[["mobili-la-mattina","Arredamento","Mobili La Mattina"],["tacos-land","Food","Tacos Land"],["mode-esterno","Moda","MODE"],["greysbeth","Allevamento","Greysbeth"],["spedire-adesso","Spedizioni","SpedireAdesso"],["luxury-hair-spa","Beauty","Luxury Hair Spa"],["trattoria-bognanno","Ristorazione","Trattoria Bognanno"],["ricambi-agricoli","Ricambi","Ricambi agricoli"],["orlando-ricambi","Ricambi","Orlando Store"],["officina","Industria","Dentro l'officina"],["mode-interno","Moda","MODE"],["instagram-agency-reel-september","Backstage","Una giornata con noi"]];
+  const reels=[["mobili-la-mattina","Arredamento","Mobili La Mattina"],["tacos-land","Food","Tacos Land"],["mode-esterno","Moda","MODE"],["greysbeth","Allevamento","Greysbeth"],["spedire-adesso","Spedizioni","SpedireAdesso"],["luxury-hair-spa","Beauty","Luxury Hair Spa"],["trattoria-bognanno","Ristorazione","Trattoria Bognanno"],["ricambi-agricoli","Ricambi","Ricambi agricoli"],["orlando-ricambi","Ricambi","Orlando Store"],["officina","Industria","Dentro l'officina"],["mode-interno","Moda","MODE"],["instagram-agency-reel-september","Backstage","Una giornata con noi"],["h_bognanno_sogno","Ristorazione","Trattoria Bognanno"],["h_caruso","Agricoltura","Caruso Macchine Agricole"],["h_ennasushi","Ristorazione","Enna Sushi & Drink"],["h_duo_regalo","Estetica","Duo Estetica"],["h_tommy_collab","Food & Wine","Tommy's Wine"],["h_duo_laser","Estetica","Duo Estetica"],["h_tommy_ennalta","Ristorazione","Tommy's Wine"],["h_ty_cambiamento","Agenzia","Il cambiamento con ty."]];
   const root=document.getElementById('reel3d'),scene=document.getElementById('scene');
   if(!root||!scene)return;
   const _mk=(img,cat,name)=>{const d=document.createElement('div');d.className='r3c';d.innerHTML=`<img src="assets/${img}.jpg" alt="" loading="lazy"><span class="cap"><small>${cat}</small><strong>${name}</strong></span>`;return d;};
@@ -1407,7 +1464,7 @@ document.querySelectorAll('.lead-form').forEach(f=>{const ins=[...f.querySelecto
     var r=rail.getBoundingClientRect(),focus=innerHeight*.62;
     var p=(focus-r.top)/(r.height||1);p=Math.max(0,Math.min(1,p));
     m.style.setProperty('--p',p.toFixed(4));
-    m.classList.toggle('live',p>0.001&&p<0.999);
+    m.classList.toggle('done',p>0.985);
     steps.forEach(function(st){var d=st.querySelector('.dot').getBoundingClientRect();
       st.classList.toggle('on',d.top+d.height/2<=focus+4);});
   }
@@ -1422,20 +1479,16 @@ document.querySelectorAll('.lead-form').forEach(f=>{const ins=[...f.querySelecto
 /* ===== il tuo mese: calendario nel telefono ===== */
 (function(){
   var days=document.getElementById('cpDays');if(!days)return;
-  var F={VET:'Vetrina',BTS:'Dietro le quinte',EDU:'Educativo',PER:'Persone',DIM:'Dimostrazione',RIS:'Risposta',APP:'Appuntamento',STO:'Storia',PRV:'Riprova'};
-  var WHY={VET:'Mostra cosa vendi nei primi secondi: chi scrolla si ferma.',EDU:'Insegna qualcosa di utile: ti rende il riferimento del settore.',BTS:'Far vedere come lavori crea fiducia più di qualsiasi slogan.',PER:'Le facce fanno affezionare: diventi un posto di qualcuno.',DIM:'Mostrare batte promettere: si crede a quello che si vede.',RIS:'Toglie il dubbio che frena chi sta per contattarti.',APP:'Un format che torna abitua le persone a cercarti.',STO:'Il perché di quello che fai è l\'unica cosa che non possono copiarti.',PRV:'Lo dice chi ha già scelto: vale più di mille parole tue.'};
-  var BANK=[['VET','Il prodotto in vetrina'],['BTS','Il dietro le quinte della giornata'],['EDU','Il consiglio che toglie un dubbio'],['PER','Le persone che ci lavorano'],['DIM','Il risultato mostrato, non promesso'],['RIS','La risposta alla domanda di tutti'],['APP','Il format fisso della settimana'],['STO','Com\'è iniziata'],['PRV','La parola a chi ha già scelto'],['EDU','L\'errore che fanno tutti'],['VET','Il dettaglio che fa la differenza'],['DIM','Prima e dopo, senza filtri']];
   var LV=[null,
-    {n:4,lab:'Leggero',t:'Presenza <em>costruita</em>',s:'Un contenuto a settimana, sempre allo stesso ritmo: chi ti segue inizia ad aspettarti.',v:42,c:34},
-    {n:8,lab:'Costante',t:'Presenza <em>riconoscibile</em>',s:'Due contenuti a settimana: il profilo prende una forma, le persone ti collegano al tuo mestiere.',v:68,c:58},
-    {n:12,lab:'Intenso',t:'Presenza <em>dominante</em>',s:'Tre contenuti a settimana: diventi quello che si vede sempre, nel tuo settore e nella tua zona.',v:92,c:82}];
-  var lev=2,map={};
+    {n:4,lab:'Leggero',t:'Presenza <em>costante</em>',s:'Ci sei ogni settimana. Chi ti cerca ti trova vivo e capisce in pochi secondi cosa fai e perché sceglierti.',v:40,c:34,a:38},
+    {n:8,lab:'Costante',t:'Presenza <em>riconoscibile</em>',s:'Il tuo profilo diventa un biglietto da visita che lavora da solo: le persone ti collegano al tuo mestiere.',v:68,c:60,a:64},
+    {n:12,lab:'Intenso',t:'Presenza <em>dominante</em>',s:'Sei quello che si vede sempre nella tua zona. Quando serve quello che fai tu, il primo nome che viene in mente è il tuo.',v:94,c:86,a:90}];
+  var lev=2;
   var range=document.getElementById('calLev'),marks=document.querySelectorAll('.lev .marks span'),
-      pan=document.getElementById('cpDay'),res=document.getElementById('calRes'),tot=document.getElementById('cpTot');
+      tot=document.getElementById('cpTot');
 
   function draw(){
     var L=LV[lev],pace=L.n;
-    pan.classList.remove('open');map={};
     range.style.setProperty('--fill',((lev-1)/2*100)+'%');
     [].forEach.call(marks,function(m){m.classList.toggle('on',+m.dataset.m===lev);});
     document.getElementById('levCur').innerHTML=L.t;
@@ -1443,35 +1496,27 @@ document.querySelectorAll('.lead-form').forEach(f=>{const ins=[...f.querySelecto
     var shootDays=pace>8?[2,16]:[2],repDay=30,html='';
     var pool=[];for(var d=1;d<=30;d++){var dow=(d-1)%7;if(dow<5&&shootDays.indexOf(d)<0&&d!==repDay)pool.push(d);}
     var step=pool.length/pace,picks={};
-    for(var i=0;i<pace;i++)picks[pool[Math.floor(i*step)]]=BANK[i%BANK.length];
+    for(var i=0;i<pace;i++)picks[pool[Math.floor(i*step)]]=1;
     for(var d2=1;d2<=30;d2++){
       var cls='cp-d',dow2=(d2-1)%7;
-      if(shootDays.indexOf(d2)>=0){cls+=' shoot';map[d2]={k:'shoot'};}
-      else if(d2===repDay){cls+=' rep';map[d2]={k:'rep'};}
-      else if(picks[d2]){cls+=' has';map[d2]={k:'c',v:picks[d2]};}
+      if(shootDays.indexOf(d2)>=0)cls+=' shoot';
+      else if(d2===repDay)cls+=' rep';
+      else if(picks[d2])cls+=' has';
       else if(dow2>4)cls+=' off';
-      html+='<div class="'+cls+'" data-d="'+d2+'">'+d2+'</div>';
+      html+='<div class="'+cls+'">'+d2+'</div>';
     }
     days.innerHTML=html;
     document.getElementById('cpPace').textContent=L.lab;
     var shoots=shootDays.length;
-    res.innerHTML='<span>'+(shoots===1?'Una giornata':'Due giornate')+' di riprese da te</span><span>Montaggio e pubblicazione gestiti</span><span>Report a fine mese</span><span>Zero ore del tuo tempo</span>';
-    tot.innerHTML='<span>'+(shoots===1?'1 giornata':'2 giornate')+' di riprese</span><span>pubblicazione gestita</span><span>1 report</span>';
-    setTimeout(function(){document.getElementById('cpB1').style.width=L.v+'%';document.getElementById('cpB2').style.width=L.c+'%';},100);
+    tot.innerHTML='<span>riprese da te</span><span>pubblicazione gestita</span><span>report a fine mese</span>';
+    setTimeout(function(){
+      document.getElementById('cpB1').style.width=L.v+'%';
+      document.getElementById('cpB2').style.width=L.c+'%';
+      document.getElementById('cpB3').style.width=L.a+'%';
+    },100);
   }
   range.addEventListener('input',function(){lev=+range.value;draw();});
   [].forEach.call(marks,function(m){m.style.cursor='pointer';m.addEventListener('click',function(){lev=+m.dataset.m;range.value=lev;draw();});});
-  days.addEventListener('click',function(e){
-    var el=e.target.closest('.cp-d');if(!el)return;
-    var d=+el.dataset.d,m=map[d];if(!m)return;
-    [].forEach.call(days.children,function(c){c.classList.remove('sel');});el.classList.add('sel');
-    var fm=document.getElementById('cpFm'),tt=document.getElementById('cpTt'),wy=document.getElementById('cpWhy'),mi=document.getElementById('cpMini');
-    if(m.k==='shoot'){fm.textContent='Riprese';tt.textContent='Giornata di riprese da te';wy.textContent='Veniamo noi con camere, luci e microfoni. Ti diciamo dove metterti e cosa dire, scena per scena.';mi.textContent='Giorno '+d+' · in mezza giornata registriamo i contenuti del periodo.';}
-    else if(m.k==='rep'){fm.textContent='Report';tt.textContent='Report e piano del mese dopo';wy.textContent='Guardiamo insieme cosa ha funzionato e cosa cambiamo. Il mese nuovo nasce da questi numeri, non da sensazioni.';mi.textContent='Giorno '+d+' · una pagina chiara, che leggi in due minuti.';}
-    else{fm.textContent='Format · '+F[m.v[0]];tt.textContent=m.v[1];wy.textContent=WHY[m.v[0]];mi.textContent='Giorno '+d+' · girato, montato e pubblicato da noi sui tuoi profili.';}
-    pan.classList.add('open');
-  });
-  document.getElementById('cpBack').addEventListener('click',function(){pan.classList.remove('open');[].forEach.call(days.children,function(c){c.classList.remove('sel');});});
   draw();
 })();
 </script>
